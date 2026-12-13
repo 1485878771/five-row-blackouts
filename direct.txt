@@ -1,0 +1,3 @@
+8 rectangles=364 prefixes=95480 accepted=4
+9 rectangles=462 prefixes=562824 accepted=44
+10 rectangles=570 prefixes=3142224 accepted=350

@@ -1,0 +1,4 @@
+fresh/
+.venv/
+__pycache__/
+*.pyc
